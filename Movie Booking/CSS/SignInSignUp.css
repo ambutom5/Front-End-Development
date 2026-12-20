@@ -1,0 +1,36 @@
+.body{
+    background-image: url(../Images/IMG_20210509_190459.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.container{
+    width: 400px;
+    margin-top: 50px;
+    margin-left: 400px;
+    border: solid;
+    background-image: linear-gradient(grey,rgb(180, 157, 157));
+}
+
+.form{
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+}
+
+.input{
+    padding: 5px;
+    border: solid;
+    border-radius: 15px;
+    font-weight: bolder;
+    background-color: rgb(135, 190, 143);
+    font-size: 15px;
+    font-style: italic;
+}
+
+.ahref{
+    text-decoration: none;
+    color: black;
+}
+
